@@ -1,0 +1,6 @@
+bin/
+backups/
+config/secrets.ini
+*.tmp
+*.exe
+*.o

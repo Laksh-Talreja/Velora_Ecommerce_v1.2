@@ -1,0 +1,23 @@
+[
+ {
+  "id": "c001",
+  "name": "Ayesha Khan",
+  "email": "ayesha@example.com",
+  "phone": "03001234567",
+  "password": "velora123"
+ },
+ {
+  "id": "c002",
+  "name": "Bilal Ahmed",
+  "email": "bilal@example.com",
+  "phone": "03219876543",
+  "password": "velora123"
+ },
+ {
+  "id": "c003",
+  "name": "Sana Malik",
+  "email": "sana@example.com",
+  "phone": "03335557788",
+  "password": "velora123"
+ }
+]

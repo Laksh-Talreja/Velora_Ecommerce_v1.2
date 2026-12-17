@@ -1,0 +1,72 @@
+/* Design tokens: dark black and gold theme. Every other stylesheet uses only these variables. */
+:root {
+  color-scheme: dark; /* dark dropdowns, date pickers and scrollbars */
+
+  /* Colors */
+  --black: #0B0B0B;
+  --black-hover: #262626;
+  --charcoal: #121110;
+  --charcoal-line: #2E2919;
+  --gold: #C9A23F;
+  --gold-bright: #E6C766;
+  --gold-text: #E6C766;
+  --gold-gradient: linear-gradient(135deg, #B8902F 0%, #E6C766 45%, #B8902F 100%);
+  --gold-tint: rgba(201, 162, 63, .16);
+  --bg: #0B0B0B;
+  --surface: #141311;
+  --surface-2: #1E1C17;
+  --border: #38311F;
+  --text: #F5EFE0;
+  --text-muted: #B8AF9A;
+  --on-dark: #FFFFFF;
+  --on-dark-muted: #B9B5AC;
+  --admin-bg: #0B0B0B;
+  --success: #4CC38A;
+  --warning: #E0A84A;
+  --warning-text: #EDBE6A;
+  --danger: #F0766B;
+  --info: #74B0F0;
+  --purple: #B8A0F5;
+  --success-tint: rgba(76, 195, 138, .16);
+  --warning-tint: rgba(224, 168, 74, .16);
+  --danger-tint: rgba(240, 118, 107, .16);
+  --info-tint: rgba(116, 176, 240, .16);
+  --purple-tint: rgba(184, 160, 245, .16);
+  --grey-tint: rgba(184, 175, 154, .16);
+  --overlay: rgba(0, 0, 0, .72);
+  --focus-ring: 0 0 0 3px rgba(201, 162, 63, .45);
+
+  /* Typography */
+  --font-head: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --fs-display: clamp(2.25rem, 4vw, 3.75rem);
+  --fs-h1: clamp(1.75rem, 3vw, 2.5rem);
+  --fs-h2: 1.75rem;
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: .875rem;
+  --fs-caption: .75rem;
+  --fs-button: .9375rem;
+
+  /* Spacing (4px base) */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px;
+  --s6: 32px; --s7: 48px; --s8: 64px; --s9: 96px;
+
+  /* Layout */
+  --container: 1280px;
+  --admin-container: 1440px;
+  --tap: 44px;
+
+  /* Radius and shadow */
+  --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-xl: 16px; --r-pill: 999px;
+  --sh-sm: 0 1px 2px rgba(0, 0, 0, .5);
+  --sh-md: 0 8px 24px rgba(0, 0, 0, .55);
+  --sh-lg: 0 20px 48px rgba(0, 0, 0, .7);
+
+  /* Motion */
+  --t-fast: 150ms; --t-base: 220ms; --t-slow: 300ms;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  /* Layers */
+  --z-header: 100; --z-tray: 150; --z-overlay: 200; --z-drawer: 210; --z-modal: 300; --z-toast: 400;
+}

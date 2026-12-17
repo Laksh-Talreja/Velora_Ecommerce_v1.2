@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Velora</title>
+  <link rel="icon" href="assets/logo/velora-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/customer.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <div id="app-header"></div>
+  <main id="main">
+    <div class="container">
+      <div class="section center" id="not-found">
+        <div class="error-code">404</div>
+        <h1>This page doesn't exist</h1>
+        <p class="muted">Try a search, or head back to the store.</p>
+        <div id="error-search" class="error-search"></div>
+        <div class="row" style="justify-content:center"><a class="btn btn-gold" href="index.html" data-link="index.html">Back to Home</a><a class="btn btn-outline" href="catalog.html" data-link="catalog.html">Shop Now</a></div>
+      </div>
+    </div>
+  </main>
+  <div id="app-footer"></div>
+  <div id="cart-drawer" hidden></div>
+  <div id="toast-stack"></div>
+  <div id="modal-root"></div>
+  <noscript><p style="padding:16px">Velora needs JavaScript to run.</p></noscript>
+  <script src="assets/vendor/lucide.js" defer></script>
+  <script type="module" src="js/pages/staticPage.js"></script>
+</body>
+</html>

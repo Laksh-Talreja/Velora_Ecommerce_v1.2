@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">VELORA — Define Your Presence</title>
+  <desc id="desc">Champagne-gold horizontal luxury wordmark with a crowned V monogram.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8E7B0"/>
+      <stop offset="0.48" stop-color="#C9A45C"/>
+      <stop offset="1" stop-color="#A77B35"/>
+    </linearGradient>
+  </defs>
+  <!-- Crown -->
+  <path d="M62 47 L48 19 L76 35 L101 8 L126 35 L154 19 L140 47 Z"
+        fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M57 54 H145" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Monogram V -->
+  <path d="M48 69 L94 174 L111 174 L157 69 L130 69 L103 133 L76 69 Z"
+        fill="url(#gold)"/>
+  <!-- Wordmark -->
+  <text x="205" y="127" fill="url(#gold)"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="88" font-weight="600" letter-spacing="12">VELORA</text>
+  <line x1="211" y1="151" x2="690" y2="151" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+  <text x="214" y="184" fill="#D8C49A"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22" letter-spacing="8">DEFINE YOUR PRESENCE</text>
+</svg>

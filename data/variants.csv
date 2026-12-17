@@ -1,0 +1,28 @@
+productId,id,label,sku,stock,color,option
+p001,p001-Standard,Standard,VL-CL-001-XL,16,,Standard
+p002,p002-Grey___S,Grey / S,VL-CL-002-Grey---S,1,Grey,S
+p002,p002-Grey___M,Grey / M,VL-CL-002-Grey---M,1,Grey,M
+p002,p002-Grey___L,Grey / L,VL-CL-002-Grey---L,1,Grey,L
+p003,p003-Standard,Standard,VL-CL-003-XL,0,,Standard
+p004,p004-Standard,Standard,VL-CL-004-36,12,,Standard
+p005,p005-Standard,Standard,VL-CL-005-XL,7,,Standard
+p006,p006-White,White,VL-CL-006-White,3,White,
+p006,p006-Grey,Grey,VL-CL-006-Grey,4,Grey,
+p007,p007-Standard,Standard,VL-WA-007-Tanstrap,9,,Standard
+p008,p008-Standard,Standard,VL-WA-008-Standard,16,,Standard
+p009,p009-Standard,Standard,VL-WA-009-Silverdial,15,,Standard
+p010,p010-Standard,Standard,VL-WA-010-Standard,6,,Standard
+p011,p011-Standard,Standard,VL-WA-011-Standard,15,,Standard
+p012,p012-Standard,Standard,VL-WA-012-Standard,0,,Standard
+p013,p013-Standard,Standard,VL-PF-013-100ml,6,,Standard
+p014,p014-Standard,Standard,VL-PF-014-100ml,5,,Standard
+p015,p015-Standard,Standard,VL-PF-015-100ml,8,,Standard
+p016,p016-Standard,Standard,VL-PF-016-100ml,12,,Standard
+p017,p017-Standard,Standard,VL-PF-017-50ml,3,,Standard
+p019,p019-Standard,Standard,VL-SH-019-45,7,,Standard
+p020,p020-Standard,Standard,VL-SH-020-45,7,,Standard
+p021,p021-Standard,Standard,VL-SH-021-45,9,,Standard
+p022,p022-Standard,Standard,VL-SH-022-44,11,,Standard
+p023,p023-Standard,Standard,VL-SH-023-45,9,,Standard
+p024,p024-Standard,Standard,VL-SH-024-44,10,,Standard
+p025,p025-Silver,Silver,3-Silver,3,Silver,

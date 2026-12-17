@@ -1,0 +1,457 @@
+{
+ "products": {
+  "p001": {
+   "views": 143,
+   "cartAdds": 20,
+   "purchases": 11,
+   "revenue": 82500
+  },
+  "p002": {
+   "views": 136,
+   "cartAdds": 19,
+   "purchases": 8,
+   "revenue": 196000
+  },
+  "p003": {
+   "views": 100,
+   "cartAdds": 14,
+   "purchases": 10,
+   "revenue": 32000
+  },
+  "p004": {
+   "views": 84,
+   "cartAdds": 14,
+   "purchases": 12,
+   "revenue": 81600
+  },
+  "p005": {
+   "views": 165,
+   "cartAdds": 23,
+   "purchases": 3,
+   "revenue": 34500
+  },
+  "p006": {
+   "views": 72,
+   "cartAdds": 11,
+   "purchases": 9,
+   "revenue": 125100
+  },
+  "p007": {
+   "views": 165,
+   "cartAdds": 23,
+   "purchases": 15,
+   "revenue": 1170000
+  },
+  "p008": {
+   "views": 65,
+   "cartAdds": 9,
+   "purchases": 5,
+   "revenue": 270000
+  },
+  "p009": {
+   "views": 54,
+   "cartAdds": 11,
+   "purchases": 9,
+   "revenue": 193500
+  },
+  "p010": {
+   "views": 91,
+   "cartAdds": 15,
+   "purchases": 13,
+   "revenue": 1157000
+  },
+  "p011": {
+   "views": 240,
+   "cartAdds": 34,
+   "purchases": 4,
+   "revenue": 250000
+  },
+  "p012": {
+   "views": 216,
+   "cartAdds": 30,
+   "purchases": 12,
+   "revenue": 540000
+  },
+  "p013": {
+   "views": 176,
+   "cartAdds": 25,
+   "purchases": 16,
+   "revenue": 264000
+  },
+  "p014": {
+   "views": 136,
+   "cartAdds": 19,
+   "purchases": 8,
+   "revenue": 119200
+  },
+  "p015": {
+   "views": 120,
+   "cartAdds": 17,
+   "purchases": 8,
+   "revenue": 87200
+  },
+  "p016": {
+   "views": 150,
+   "cartAdds": 21,
+   "purchases": 10,
+   "revenue": 89000
+  },
+  "p017": {
+   "views": 195,
+   "cartAdds": 27,
+   "purchases": 15,
+   "revenue": 315000
+  },
+  "p018": {
+   "views": 28,
+   "cartAdds": 6,
+   "purchases": 4,
+   "revenue": 18000
+  },
+  "p019": {
+   "views": 91,
+   "cartAdds": 13,
+   "purchases": 7,
+   "revenue": 132300
+  },
+  "p020": {
+   "views": 224,
+   "cartAdds": 32,
+   "purchases": 14,
+   "revenue": 315000
+  },
+  "p021": {
+   "views": 24,
+   "cartAdds": 6,
+   "purchases": 4,
+   "revenue": 42000
+  },
+  "p022": {
+   "views": 238,
+   "cartAdds": 34,
+   "purchases": 14,
+   "revenue": 217000
+  },
+  "p023": {
+   "views": 112,
+   "cartAdds": 16,
+   "purchases": 7,
+   "revenue": 99400
+  },
+  "p024": {
+   "views": 192,
+   "cartAdds": 27,
+   "purchases": 12,
+   "revenue": 82800
+  }
+ },
+ "series": [
+  {
+   "daysAgo": 29,
+   "orders": 4,
+   "cancelled": 0,
+   "sales": 96000,
+   "views": 90,
+   "cartAdds": 12,
+   "purchases": 6
+  },
+  {
+   "daysAgo": 28,
+   "orders": 5,
+   "cancelled": 0,
+   "sales": 98000,
+   "views": 105,
+   "cartAdds": 10,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 27,
+   "orders": 4,
+   "cancelled": 0,
+   "sales": 94000,
+   "views": 112,
+   "cartAdds": 28,
+   "purchases": 7
+  },
+  {
+   "daysAgo": 26,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 94000,
+   "views": 84,
+   "cartAdds": 12,
+   "purchases": 4
+  },
+  {
+   "daysAgo": 25,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 43000,
+   "views": 72,
+   "cartAdds": 12,
+   "purchases": 6
+  },
+  {
+   "daysAgo": 24,
+   "orders": 2,
+   "cancelled": 0,
+   "sales": 41000,
+   "views": 57,
+   "cartAdds": 6,
+   "purchases": 3
+  },
+  {
+   "daysAgo": 23,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 50000,
+   "views": 90,
+   "cartAdds": 15,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 22,
+   "orders": 5,
+   "cancelled": 1,
+   "sales": 132000,
+   "views": 112,
+   "cartAdds": 21,
+   "purchases": 7
+  },
+  {
+   "daysAgo": 21,
+   "orders": 4,
+   "cancelled": 0,
+   "sales": 84000,
+   "views": 91,
+   "cartAdds": 14,
+   "purchases": 7
+  },
+  {
+   "daysAgo": 20,
+   "orders": 2,
+   "cancelled": 0,
+   "sales": 27000,
+   "views": 75,
+   "cartAdds": 20,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 19,
+   "orders": 1,
+   "cancelled": 0,
+   "sales": 5000,
+   "views": 19,
+   "cartAdds": 2,
+   "purchases": 1
+  },
+  {
+   "daysAgo": 18,
+   "orders": 5,
+   "cancelled": 0,
+   "sales": 90000,
+   "views": 60,
+   "cartAdds": 20,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 17,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 75000,
+   "views": 55,
+   "cartAdds": 15,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 16,
+   "orders": 4,
+   "cancelled": 0,
+   "sales": 83000,
+   "views": 77,
+   "cartAdds": 28,
+   "purchases": 7
+  },
+  {
+   "daysAgo": 15,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 88000,
+   "views": 50,
+   "cartAdds": 10,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 14,
+   "orders": 5,
+   "cancelled": 0,
+   "sales": 121000,
+   "views": 140,
+   "cartAdds": 14,
+   "purchases": 7
+  },
+  {
+   "daysAgo": 13,
+   "orders": 6,
+   "cancelled": 1,
+   "sales": 166000,
+   "views": 144,
+   "cartAdds": 32,
+   "purchases": 8
+  },
+  {
+   "daysAgo": 12,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 67000,
+   "views": 84,
+   "cartAdds": 8,
+   "purchases": 4
+  },
+  {
+   "daysAgo": 11,
+   "orders": 2,
+   "cancelled": 0,
+   "sales": 33000,
+   "views": 50,
+   "cartAdds": 15,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 10,
+   "orders": 4,
+   "cancelled": 0,
+   "sales": 104000,
+   "views": 90,
+   "cartAdds": 12,
+   "purchases": 6
+  },
+  {
+   "daysAgo": 9,
+   "orders": 2,
+   "cancelled": 0,
+   "sales": 54000,
+   "views": 26,
+   "cartAdds": 6,
+   "purchases": 2
+  },
+  {
+   "daysAgo": 8,
+   "orders": 2,
+   "cancelled": 0,
+   "sales": 40000,
+   "views": 100,
+   "cartAdds": 15,
+   "purchases": 5
+  },
+  {
+   "daysAgo": 7,
+   "orders": 6,
+   "cancelled": 0,
+   "sales": 141000,
+   "views": 132,
+   "cartAdds": 24,
+   "purchases": 6
+  },
+  {
+   "daysAgo": 6,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 94000,
+   "views": 63,
+   "cartAdds": 6,
+   "purchases": 3
+  },
+  {
+   "daysAgo": 5,
+   "orders": 6,
+   "cancelled": 0,
+   "sales": 96000,
+   "views": 133,
+   "cartAdds": 28,
+   "purchases": 7
+  },
+  {
+   "daysAgo": 4,
+   "orders": 4,
+   "cancelled": 1,
+   "sales": 107000,
+   "views": 60,
+   "cartAdds": 12,
+   "purchases": 6
+  },
+  {
+   "daysAgo": 3,
+   "orders": 6,
+   "cancelled": 0,
+   "sales": 124000,
+   "views": 84,
+   "cartAdds": 12,
+   "purchases": 6
+  },
+  {
+   "daysAgo": 2,
+   "orders": 3,
+   "cancelled": 0,
+   "sales": 85000,
+   "views": 64,
+   "cartAdds": 8,
+   "purchases": 4
+  },
+  {
+   "daysAgo": 1,
+   "orders": 1,
+   "cancelled": 0,
+   "sales": 34000,
+   "views": 60,
+   "cartAdds": 12,
+   "purchases": 3
+  },
+  {
+   "daysAgo": 0,
+   "orders": 5,
+   "cancelled": 0,
+   "sales": 141000,
+   "views": 144,
+   "cartAdds": 16,
+   "purchases": 8
+  }
+ ],
+ "abandoned": [
+  {
+   "sessionId": "s_70ac06acdf703017",
+   "itemCount": 2,
+   "value": 4000,
+   "minutesAgo": 45,
+   "marked": false
+  },
+  {
+   "sessionId": "s_cc966f46c6aa7d55",
+   "itemCount": 2,
+   "value": 26000,
+   "minutesAgo": 95,
+   "marked": false
+  },
+  {
+   "sessionId": "s_7936d536243d3570",
+   "itemCount": 1,
+   "value": 11000,
+   "minutesAgo": 180,
+   "marked": false
+  },
+  {
+   "sessionId": "s_aead44b0537390e5",
+   "itemCount": 4,
+   "value": 17000,
+   "minutesAgo": 700,
+   "marked": true
+  },
+  {
+   "sessionId": "s_8f6f915fe21b37ca",
+   "itemCount": 1,
+   "value": 35000,
+   "minutesAgo": 1500,
+   "marked": true
+  }
+ ]
+}

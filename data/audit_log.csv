@@ -1,0 +1,127 @@
+id,at,actor,type,target,summary,ip,result
+L1,2026-12-11T14:28:47Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L2,2026-12-11T14:29:01Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L3,2026-12-11T14:46:38Z,laksh_talreja,upload.image,u-0063163d76714f34.webp,Uploaded product image,127.0.0.1,ok
+L4,2026-12-11T14:46:41Z,laksh_talreja,product.update,p009,Updated product,127.0.0.1,ok
+L5,2026-12-11T14:51:40Z,laksh_talreja,upload.image,u-61f4f99632eb45a1.jpg,Uploaded product image,127.0.0.1,ok
+L6,2026-12-11T14:51:43Z,laksh_talreja,product.update,p007,Updated product,127.0.0.1,ok
+L7,2026-12-11T14:52:06Z,laksh_talreja,product.update,p007,Updated product,127.0.0.1,ok
+L8,2026-12-11T14:52:18Z,laksh_talreja,upload.image,u-5566c1fe344e63e3.jpg,Uploaded product image,127.0.0.1,ok
+L9,2026-12-11T14:52:19Z,laksh_talreja,product.update,p008,Updated product,127.0.0.1,ok
+L10,2026-12-11T14:52:31Z,laksh_talreja,upload.image,u-e49cfcbe1994a2b9.jpg,Uploaded product image,127.0.0.1,ok
+L11,2026-12-11T14:52:32Z,laksh_talreja,product.update,p010,Updated product,127.0.0.1,ok
+L12,2026-12-11T14:52:43Z,laksh_talreja,upload.image,u-6672fd7bc2267646.jpg,Uploaded product image,127.0.0.1,ok
+L13,2026-12-11T14:52:46Z,laksh_talreja,product.update,p011,Updated product,127.0.0.1,ok
+L14,2026-12-11T14:52:59Z,laksh_talreja,upload.image,u-991f736a263394e2.jpg,Uploaded product image,127.0.0.1,ok
+L15,2026-12-11T14:53:01Z,laksh_talreja,product.update,p012,Updated product,127.0.0.1,ok
+L16,2026-12-11T14:53:10Z,laksh_talreja,product.archive,p007,Archived product,127.0.0.1,ok
+L17,2026-12-11T14:54:53Z,laksh_talreja,product.update,p007,Updated product,127.0.0.1,ok
+L18,2026-12-11T14:59:26Z,laksh_talreja,upload.image,u-d768f7596893bc45.jpg,Uploaded product image,127.0.0.1,ok
+L19,2026-12-11T14:59:27Z,laksh_talreja,product.update,p013,Updated product,127.0.0.1,ok
+L20,2026-12-11T14:59:43Z,laksh_talreja,upload.image,u-98b40a059d513ac1.jpg,Uploaded product image,127.0.0.1,ok
+L21,2026-12-11T14:59:44Z,laksh_talreja,product.update,p014,Updated product,127.0.0.1,ok
+L22,2026-12-11T15:00:00Z,laksh_talreja,upload.image,u-a597f806bb0be9ac.jpg,Uploaded product image,127.0.0.1,ok
+L23,2026-12-11T15:00:09Z,laksh_talreja,product.update,p015,Updated product,127.0.0.1,ok
+L24,2026-12-11T15:00:22Z,laksh_talreja,upload.image,u-6bc5e767237d4a46.jpg,Uploaded product image,127.0.0.1,ok
+L25,2026-12-11T15:00:23Z,laksh_talreja,product.update,p016,Updated product,127.0.0.1,ok
+L26,2026-12-11T15:00:32Z,laksh_talreja,upload.image,u-10e49c7d093c5cf9.jpg,Uploaded product image,127.0.0.1,ok
+L27,2026-12-11T15:00:34Z,laksh_talreja,product.update,p017,Updated product,127.0.0.1,ok
+L28,2026-12-11T15:00:47Z,laksh_talreja,upload.image,u-1509d3c9cb5fa78b.jpg,Uploaded product image,127.0.0.1,ok
+L29,2026-12-11T15:00:53Z,laksh_talreja,product.update,p018,Updated product,127.0.0.1,ok
+L30,2026-12-11T15:04:17Z,laksh_talreja,upload.image,u-c474b54887db8524.jpg,Uploaded product image,127.0.0.1,ok
+L31,2026-12-11T15:04:19Z,laksh_talreja,product.update,p021,Updated product,127.0.0.1,ok
+L32,2026-12-11T15:04:38Z,laksh_talreja,upload.image,u-031c2aacee357961.jpg,Uploaded product image,127.0.0.1,ok
+L33,2026-12-11T15:04:38Z,laksh_talreja,product.update,p019,Updated product,127.0.0.1,ok
+L34,2026-12-11T15:04:50Z,laksh_talreja,upload.image,u-81003d16a1e8a5e8.jpg,Uploaded product image,127.0.0.1,ok
+L35,2026-12-11T15:04:51Z,laksh_talreja,product.update,p020,Updated product,127.0.0.1,ok
+L36,2026-12-11T15:05:01Z,laksh_talreja,upload.image,u-416e8ff974b61d9a.jpg,Uploaded product image,127.0.0.1,ok
+L37,2026-12-11T15:05:02Z,laksh_talreja,product.update,p022,Updated product,127.0.0.1,ok
+L38,2026-12-11T15:05:12Z,laksh_talreja,upload.image,u-e499e22fc8f2cad2.jpg,Uploaded product image,127.0.0.1,ok
+L39,2026-12-11T15:05:13Z,laksh_talreja,product.update,p023,Updated product,127.0.0.1,ok
+L40,2026-12-11T15:05:26Z,laksh_talreja,upload.image,u-790aa0ae0bc73225.jpg,Uploaded product image,127.0.0.1,ok
+L41,2026-12-11T15:05:27Z,laksh_talreja,product.update,p024,Updated product,127.0.0.1,ok
+L42,2026-12-11T15:05:49Z,laksh_talreja,product.update,p024,Updated product,127.0.0.1,ok
+L43,2026-12-11T15:09:10Z,laksh_talreja,upload.image,u-545e2ddc93fd81f5.jpg,Uploaded product image,127.0.0.1,ok
+L44,2026-12-11T15:09:11Z,laksh_talreja,product.update,p003,Updated product,127.0.0.1,ok
+L45,2026-12-11T15:09:23Z,laksh_talreja,upload.image,u-ce02147a59665e1c.jpg,Uploaded product image,127.0.0.1,ok
+L46,2026-12-11T15:09:25Z,laksh_talreja,product.update,p001,Updated product,127.0.0.1,ok
+L47,2026-12-11T15:10:05Z,laksh_talreja,upload.image,u-a30ff30cd65a0265.jpg,Uploaded product image,127.0.0.1,ok
+L48,2026-12-11T15:10:06Z,laksh_talreja,product.update,p004,Updated product,127.0.0.1,ok
+L49,2026-12-11T15:10:19Z,laksh_talreja,upload.image,u-f0b22acfc4cef12e.jpg,Uploaded product image,127.0.0.1,ok
+L50,2026-12-11T15:10:20Z,laksh_talreja,product.update,p005,Updated product,127.0.0.1,ok
+L51,2026-12-11T15:10:40Z,laksh_talreja,upload.image,u-05c6fd5b6c080dd2.jpg,Uploaded product image,127.0.0.1,ok
+L52,2026-12-11T15:10:41Z,laksh_talreja,product.update,p006,Updated product,127.0.0.1,ok
+L53,2026-12-11T15:12:01Z,laksh_talreja,upload.image,u-ee2c29ba60978049.jpg,Uploaded product image,127.0.0.1,ok
+L54,2026-12-11T15:12:02Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L55,2026-12-11T15:25:21Z,laksh_talreja,upload.image,u-749f495a8fd9cdf2.jpg,Uploaded product image,127.0.0.1,ok
+L56,2026-12-11T15:25:27Z,laksh_talreja,product.update,p006,Updated product,127.0.0.1,ok
+L57,2026-12-11T15:26:17Z,laksh_talreja,upload.image,u-c3ac2bbd74c0f3f0.jpg,Uploaded product image,127.0.0.1,ok
+L58,2026-12-11T15:26:47Z,laksh_talreja,upload.image,u-b831a757311ab806.jpg,Uploaded product image,127.0.0.1,ok
+L59,2026-12-11T15:26:53Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L60,2026-12-11T15:28:01Z,laksh_talreja,upload.image,u-5e1de1363260b069.jpg,Uploaded product image,127.0.0.1,ok
+L61,2026-12-11T15:28:14Z,laksh_talreja,upload.image,u-7360509cde9b7195.jpg,Uploaded product image,127.0.0.1,ok
+L62,2026-12-11T15:28:22Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L63,2026-12-11T15:29:03Z,laksh_talreja,upload.image,u-e7ff61d1b78ee4f4.jpg,Uploaded product image,127.0.0.1,ok
+L64,2026-12-11T15:29:04Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L65,2026-12-11T15:29:41Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L66,2026-12-11T15:29:53Z,laksh_talreja,upload.image,u-81594ccbfa29c325.jpg,Uploaded product image,127.0.0.1,ok
+L67,2026-12-11T15:30:04Z,laksh_talreja,upload.image,u-90bf5ac22188a118.jpg,Uploaded product image,127.0.0.1,ok
+L68,2026-12-11T15:30:10Z,laksh_talreja,product.update,p006,Updated product,127.0.0.1,ok
+L69,2026-12-11T15:30:50Z,laksh_talreja,upload.image,u-f993c569239ef29f.jpg,Uploaded product image,127.0.0.1,ok
+L70,2026-12-11T15:30:55Z,laksh_talreja,product.update,p006,Updated product,127.0.0.1,ok
+L71,2026-12-11T15:34:32Z,laksh_talreja,upload.image,u-7823560c07c49311.jpg,Uploaded product image,127.0.0.1,ok
+L72,2026-12-11T15:34:44Z,laksh_talreja,upload.image,u-4076f5ca5f71e090.jpg,Uploaded product image,127.0.0.1,ok
+L73,2026-12-11T15:35:07Z,laksh_talreja,product.create,p025,Created product,127.0.0.1,ok
+L74,2026-12-11T15:36:19Z,laksh_talreja,product.delete,p018,Deleted product,127.0.0.1,ok
+L75,2026-12-11T15:38:38Z,laksh_talreja,order.status,ORD-1010,Status set to confirmed,127.0.0.1,ok
+L76,2026-12-11T15:39:11Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L77,2026-12-11T15:40:06Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L78,2026-12-11T15:41:27Z,laksh_talreja,product.update,p002,Updated product,127.0.0.1,ok
+L79,2026-12-11T15:45:52Z,laksh_talreja,discount.update,d001,Updated discount,127.0.0.1,ok
+L80,2026-12-11T15:46:44Z,laksh_talreja,discount.update,d001,Updated discount,127.0.0.1,ok
+L81,2026-12-11T15:50:54Z,laksh_talreja,order.status,ORD-1010,Status set to processing,127.0.0.1,ok
+L82,2026-12-11T15:51:09Z,laksh_talreja,order.status,ORD-1010,Status set to shipped,127.0.0.1,ok
+L83,2026-12-11T15:51:20Z,laksh_talreja,order.status,ORD-1010,Status set to delivered,127.0.0.1,ok
+L84,2026-12-11T15:51:56Z,laksh_talreja,order.cancel,ORD-1011,Order cancelled,127.0.0.1,ok
+L85,2026-12-11T15:53:34Z,laksh_talreja,order.status,ORD-1012,Status set to confirmed,127.0.0.1,ok
+L86,2026-12-11T15:54:07Z,laksh_talreja,order.cancel,ORD-1012,Order cancelled,127.0.0.1,ok
+L87,2026-12-11T15:58:16Z,laksh_talreja,admin.password_reset,a001,Password reset by email code,127.0.0.1,ok
+L88,2026-12-11T15:58:26Z,laksh_talreja,admin.login,,Failed admin login,127.0.0.1,fail
+L89,2026-12-11T15:58:31Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L90,2026-12-11T15:58:42Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L91,2026-12-11T23:06:14Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L92,2026-12-11T23:06:21Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L93,2026-12-11T23:08:04Z,laksh_talreja,upload.image,u-8a3fcae551c1fd87.jpg,Uploaded product image,127.0.0.1,ok
+L94,2026-12-11T23:12:28Z,laksh_talreja,upload.image,u-0938dcf181d340e9.jpg,Uploaded product image,127.0.0.1,ok
+L95,2026-12-11T23:16:09Z,laksh_talreja,upload.image,u-56606e11fc88e003.jpg,Uploaded product image,127.0.0.1,ok
+L96,2026-12-11T23:16:17Z,laksh_talreja,upload.image,u-f26153d6dd2be1f5.jpg,Uploaded product image,127.0.0.1,ok
+L97,2026-12-11T23:16:22Z,laksh_talreja,upload.image,u-0def6cfc9f68f3e1.jpg,Uploaded product image,127.0.0.1,ok
+L98,2026-12-11T23:16:55Z,laksh_talreja,upload.image,u-3e9537cff1483b5f.jpg,Uploaded product image,127.0.0.1,ok
+L99,2026-12-11T23:17:03Z,laksh_talreja,category.update,clothing,Saved category,127.0.0.1,ok
+L100,2026-12-11T23:17:03Z,laksh_talreja,category.update,watches,Saved category,127.0.0.1,ok
+L101,2026-12-11T23:17:03Z,laksh_talreja,category.update,perfumes,Saved category,127.0.0.1,ok
+L102,2026-12-11T23:17:03Z,laksh_talreja,category.update,shoes,Saved category,127.0.0.1,ok
+L103,2026-12-12T15:46:08Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L104,2026-12-12T15:46:22Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L105,2026-12-12T15:46:34Z,laksh_talreja,upload.image,u-d85b694fa666aa3f.jpg,Uploaded product image,127.0.0.1,ok
+L106,2026-12-12T15:51:19Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L107,2026-12-12T15:51:27Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L108,2026-12-12T15:55:31Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L109,2026-12-12T15:55:55Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L110,2026-12-12T15:56:28Z,laksh_talreja,upload.image,u-e529f948594fca5e.jpg,Uploaded product image,127.0.0.1,ok
+L111,2026-12-12T16:55:18Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L112,2026-12-12T16:55:26Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L113,2026-12-12T17:09:53Z,laksh_talreja,category.update,clothing,Saved category,127.0.0.1,ok
+L114,2026-12-12T17:09:53Z,laksh_talreja,category.update,watches,Saved category,127.0.0.1,ok
+L115,2026-12-12T17:09:53Z,laksh_talreja,category.update,perfumes,Saved category,127.0.0.1,ok
+L116,2026-12-12T17:09:53Z,laksh_talreja,category.update,shoes,Saved category,127.0.0.1,ok
+L117,2026-12-12T17:38:16Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L118,2026-12-12T17:38:22Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L119,2026-12-12T17:48:10Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L120,2026-12-12T17:48:20Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L121,2026-12-14T10:15:15Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L122,2026-12-14T10:15:33Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L123,2026-12-14T12:01:40Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L124,2026-12-14T12:01:48Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok
+L125,2026-12-15T06:56:32Z,laksh_talreja,admin.login_code,a001,Login code sent,127.0.0.1,ok
+L126,2026-12-15T06:56:39Z,laksh_talreja,admin.login,a001,Admin logged in,127.0.0.1,ok

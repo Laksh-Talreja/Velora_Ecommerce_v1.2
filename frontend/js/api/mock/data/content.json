@@ -1,0 +1,88 @@
+{
+ "announcement": {
+  "text": "Free shipping on orders over PKR 10,000",
+  "enabled": true
+ },
+ "hero": {
+  "eyebrow": "The Autumn Edit",
+  "title": "Quiet luxury, made to last",
+  "subtitle": "Considered clothing, watches, fragrance and footwear for every day and every occasion.",
+  "primaryLabel": "Shop the Collection",
+  "primaryLink": "catalog.html",
+  "secondaryLabel": "Explore Watches",
+  "secondaryLink": "catalog.html?category=watches",
+  "image": "assets/images/hero/hero.jpg"
+ },
+ "promo": {
+  "title": "10% off your order",
+  "text": "Use this code on orders over PKR 5,000.",
+  "code": "VELORA10",
+  "buttonLabel": "Shop Now",
+  "link": "catalog.html"
+ },
+ "featuredProductIds": [
+  "p002",
+  "p010",
+  "p019",
+  "p014"
+ ],
+ "about": [
+  {
+   "heading": "Our story",
+   "text": "Velora began with a simple idea: fewer, better things. We curate clothing, watches, perfumes and shoes that stay relevant long after trends move on."
+  },
+  {
+   "heading": "What we value",
+   "text": "Honest materials, careful finishing and fair prices. Every piece is checked before it leaves our store."
+  },
+  {
+   "heading": "About this project",
+   "text": "This store is a university prototype: a DSA-Based E-Commerce Product Management System."
+  }
+ ],
+ "faq": [
+  {
+   "heading": "How long does delivery take?",
+   "text": "Orders usually arrive within 3–5 working days."
+  },
+  {
+   "heading": "Which payment methods do you accept?",
+   "text": "Cash on Delivery, plus demo card and Easypaisa/JazzCash options. No real payment is taken."
+  },
+  {
+   "heading": "Can I cancel my order?",
+   "text": "Yes, while its status is New. Open My Orders and choose Cancel Order."
+  },
+  {
+   "heading": "Do I need an account?",
+   "text": "You can browse, compare and use the bag as a guest. An account is needed for the wishlist, checkout and reviews."
+  }
+ ],
+ "shippingReturns": [
+  {
+   "heading": "Shipping",
+   "text": "A flat fee of PKR 300 applies. Shipping is free on orders over PKR 10,000."
+  },
+  {
+   "heading": "Delivery time",
+   "text": "3–5 working days across Pakistan."
+  },
+  {
+   "heading": "Returns",
+   "text": "Unused items can be returned within 7 days of delivery in their original packaging."
+  },
+  {
+   "heading": "Refunds",
+   "text": "This is a demo store, so no real payments or refunds take place."
+  }
+ ],
+ "contact": {
+  "address": "14 Zamzama Boulevard, DHA Phase 5, Karachi",
+  "phone": "+92 300 1234567",
+  "email": "hello@velora.pk",
+  "hours": "Mon–Sat, 11:00 AM – 9:00 PM",
+  "instagram": "#",
+  "facebook": "#",
+  "tiktok": "#"
+ }
+}

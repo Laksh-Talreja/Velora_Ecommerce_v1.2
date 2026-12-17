@@ -1,0 +1,5 @@
+ownerId,productId,variantId,quantity,addedAt,discountCode,lastActivity
+c002,p021,p021-Standard,1,2026-12-11T15:59:25Z,,1797004765
+c003,p010,p010-Standard,1,2026-12-09T09:22:23Z,,0
+c004,p013,p013-Standard,1,2026-12-11T16:06:10Z,,1797005318
+c004,p020,p020-Standard,1,2026-12-11T16:08:38Z,,1797005318

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" role="img" aria-labelledby="title desc">
+  <title id="title">VELORA</title>
+  <desc id="desc">Horizontal champagne-gold crowned V monogram and VELORA wordmark for dark backgrounds.</desc>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F8E7B0"/><stop offset=".5" stop-color="#C9A45C"/><stop offset="1" stop-color="#A77B35"/>
+  </linearGradient></defs>
+  <g transform="translate(12 5)">
+    <path d="M22 39 L12 17 L34 29 L55 7 L76 29 L98 17 L88 39 Z" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M28 47 H82" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M17 57 L49 133 L61 133 L93 57 L73 57 L55 105 L37 57 Z" fill="url(#gold)"/>
+  </g>
+  <text x="142" y="91" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="600" letter-spacing="9">VELORA</text>
+  <line x1="145" y1="108" x2="685" y2="108" stroke="url(#gold)" stroke-width="1.8" opacity=".75"/>
+  <text x="148" y="136" fill="#E3D2AE" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="5.2">DEFINE YOUR PRESENCE</text>
+</svg>

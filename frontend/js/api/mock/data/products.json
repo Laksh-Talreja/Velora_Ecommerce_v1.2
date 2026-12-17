@@ -1,0 +1,1529 @@
+[
+ {
+  "id": "p001",
+  "sku": "VL-CL-001",
+  "name": "Linen Overshirt",
+  "category": "clothing",
+  "shortDescription": "Breathable linen layer for warm days.",
+  "description": "Cut from washed European linen, this overshirt works as a light jacket or an open layer. The relaxed shape and corozo buttons keep it quietly refined.",
+  "price": 8900,
+  "salePrice": 7500,
+  "images": [
+   "assets/images/products/p001-1.jpg",
+   "assets/images/products/p001-2.jpg",
+   "assets/images/products/p001-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "100% linen"
+   },
+   {
+    "label": "Fit",
+    "value": "Relaxed"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash cold"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p001-S",
+    "label": "S",
+    "sku": "VL-CL-001-S",
+    "stock": 11
+   },
+   {
+    "id": "p001-M",
+    "label": "M",
+    "sku": "VL-CL-001-M",
+    "stock": 8
+   },
+   {
+    "id": "p001-L",
+    "label": "L",
+    "sku": "VL-CL-001-L",
+    "stock": 12
+   },
+   {
+    "id": "p001-XL",
+    "label": "XL",
+    "sku": "VL-CL-001-XL",
+    "stock": 16
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p021",
+   "p013"
+  ],
+  "createdDaysAgo": 30
+ },
+ {
+  "id": "p002",
+  "sku": "VL-CL-002",
+  "name": "Tailored Wool Blazer",
+  "category": "clothing",
+  "shortDescription": "Sharp half-canvas blazer in pure wool.",
+  "description": "A structured wool blazer with a natural shoulder and half-canvas front. It moves easily from the office to evening events.",
+  "price": 24500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p002-1.jpg",
+   "assets/images/products/p002-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "100% wool"
+   },
+   {
+    "label": "Fit",
+    "value": "Tailored"
+   },
+   {
+    "label": "Care",
+    "value": "Dry clean only"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p002-S",
+    "label": "S",
+    "sku": "VL-CL-002-S",
+    "stock": 6
+   },
+   {
+    "id": "p002-M",
+    "label": "M",
+    "sku": "VL-CL-002-M",
+    "stock": 7
+   },
+   {
+    "id": "p002-L",
+    "label": "L",
+    "sku": "VL-CL-002-L",
+    "stock": 14
+   },
+   {
+    "id": "p002-XL",
+    "label": "XL",
+    "sku": "VL-CL-002-XL",
+    "stock": 7
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": true,
+  "relatedIds": [
+   "p019",
+   "p010",
+   "p014"
+  ],
+  "createdDaysAgo": 33
+ },
+ {
+  "id": "p003",
+  "sku": "VL-CL-003",
+  "name": "Essential Cotton Tee",
+  "category": "clothing",
+  "shortDescription": "Heavyweight combed cotton tee.",
+  "description": "A dense combed-cotton jersey that keeps its shape wash after wash. The ribbed collar sits flat and the fit is easy without being loose.",
+  "price": 3200,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p003-1.jpg",
+   "assets/images/products/p003-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "100% combed cotton"
+   },
+   {
+    "label": "Fit",
+    "value": "Regular"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash 30°C"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p003-S",
+    "label": "S",
+    "sku": "VL-CL-003-S",
+    "stock": 11
+   },
+   {
+    "id": "p003-M",
+    "label": "M",
+    "sku": "VL-CL-003-M",
+    "stock": 15
+   },
+   {
+    "id": "p003-L",
+    "label": "L",
+    "sku": "VL-CL-003-L",
+    "stock": 6
+   },
+   {
+    "id": "p003-XL",
+    "label": "XL",
+    "sku": "VL-CL-003-XL",
+    "stock": 0
+   }
+  ],
+  "status": "active",
+  "isNew": true,
+  "isFeatured": false,
+  "relatedIds": [
+   "p021",
+   "p011"
+  ],
+  "createdDaysAgo": 5
+ },
+ {
+  "id": "p004",
+  "sku": "VL-CL-004",
+  "name": "Slim Chino Trousers",
+  "category": "clothing",
+  "shortDescription": "Tapered chinos with a touch of stretch.",
+  "description": "Slim chino trousers in brushed twill with a hint of stretch. A clean front and tapered leg make them an everyday staple.",
+  "price": 6800,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p004-1.jpg",
+   "assets/images/products/p004-2.jpg",
+   "assets/images/products/p004-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "98% cotton, 2% elastane"
+   },
+   {
+    "label": "Fit",
+    "value": "Slim"
+   },
+   {
+    "label": "Care",
+    "value": "Machine wash 30°C"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p004-30",
+    "label": "30",
+    "sku": "VL-CL-004-30",
+    "stock": 9
+   },
+   {
+    "id": "p004-32",
+    "label": "32",
+    "sku": "VL-CL-004-32",
+    "stock": 6
+   },
+   {
+    "id": "p004-34",
+    "label": "34",
+    "sku": "VL-CL-004-34",
+    "stock": 7
+   },
+   {
+    "id": "p004-36",
+    "label": "36",
+    "sku": "VL-CL-004-36",
+    "stock": 12
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p022",
+   "p009"
+  ],
+  "createdDaysAgo": 39
+ },
+ {
+  "id": "p005",
+  "sku": "VL-CL-005",
+  "name": "Merino Knit Sweater",
+  "category": "clothing",
+  "shortDescription": "Fine merino knit that regulates warmth.",
+  "description": "Knitted from extra-fine merino wool, this sweater is soft against the skin and never bulky. Wear it alone or under a blazer.",
+  "price": 11500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p005-1.jpg",
+   "assets/images/products/p005-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "100% merino wool"
+   },
+   {
+    "label": "Fit",
+    "value": "Regular"
+   },
+   {
+    "label": "Care",
+    "value": "Hand wash"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p005-S",
+    "label": "S",
+    "sku": "VL-CL-005-S",
+    "stock": 12
+   },
+   {
+    "id": "p005-M",
+    "label": "M",
+    "sku": "VL-CL-005-M",
+    "stock": 7
+   },
+   {
+    "id": "p005-L",
+    "label": "L",
+    "sku": "VL-CL-005-L",
+    "stock": 9
+   },
+   {
+    "id": "p005-XL",
+    "label": "XL",
+    "sku": "VL-CL-005-XL",
+    "stock": 7
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p017",
+   "p022"
+  ],
+  "createdDaysAgo": 42
+ },
+ {
+  "id": "p006",
+  "sku": "VL-CL-006",
+  "name": "Classic Denim Jacket",
+  "category": "clothing",
+  "shortDescription": "Timeless denim jacket with a lived-in wash.",
+  "description": "A mid-weight denim jacket with a softened wash and antique brass hardware. It only gets better with age.",
+  "price": 13900,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p006-1.jpg",
+   "assets/images/products/p006-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "100% cotton denim"
+   },
+   {
+    "label": "Fit",
+    "value": "Regular"
+   },
+   {
+    "label": "Care",
+    "value": "Wash inside out"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p006-S",
+    "label": "S",
+    "sku": "VL-CL-006-S",
+    "stock": 14
+   },
+   {
+    "id": "p006-M",
+    "label": "M",
+    "sku": "VL-CL-006-M",
+    "stock": 12
+   },
+   {
+    "id": "p006-L",
+    "label": "L",
+    "sku": "VL-CL-006-L",
+    "stock": 6
+   },
+   {
+    "id": "p006-XL",
+    "label": "XL",
+    "sku": "VL-CL-006-XL",
+    "stock": 15
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p020",
+   "p008"
+  ],
+  "createdDaysAgo": 45
+ },
+ {
+  "id": "p007",
+  "sku": "VL-WA-007",
+  "name": "Aurelian Automatic",
+  "category": "watches",
+  "shortDescription": "Self-winding movement with an open case back.",
+  "description": "An automatic watch with a sunburst dial and sapphire crystal. The exhibition case back shows the movement at work.",
+  "price": 78000,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p007-1.jpg",
+   "assets/images/products/p007-2.jpg",
+   "assets/images/products/p007-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Case size",
+    "value": "41 mm"
+   },
+   {
+    "label": "Movement",
+    "value": "Automatic"
+   },
+   {
+    "label": "Strap",
+    "value": "Leather"
+   },
+   {
+    "label": "Water resistance",
+    "value": "50 m"
+   },
+   {
+    "label": "Glass",
+    "value": "Sapphire"
+   }
+  ],
+  "variantType": "option",
+  "variants": [
+   {
+    "id": "p007-Black strap",
+    "label": "Black strap",
+    "sku": "VL-WA-007-Blackstrap",
+    "stock": 7
+   },
+   {
+    "id": "p007-Tan strap",
+    "label": "Tan strap",
+    "sku": "VL-WA-007-Tanstrap",
+    "stock": 9
+   }
+  ],
+  "status": "active",
+  "isNew": true,
+  "isFeatured": false,
+  "relatedIds": [
+   "p019"
+  ],
+  "createdDaysAgo": 5
+ },
+ {
+  "id": "p008",
+  "sku": "VL-WA-008",
+  "name": "Chronos Steel Chronograph",
+  "category": "watches",
+  "shortDescription": "Three-register chronograph in steel.",
+  "description": "A solid steel chronograph with a tachymeter bezel and three clean sub-dials. Built for daily wear.",
+  "price": 54000,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p008-1.jpg",
+   "assets/images/products/p008-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Case size",
+    "value": "43 mm"
+   },
+   {
+    "label": "Movement",
+    "value": "Quartz chronograph"
+   },
+   {
+    "label": "Strap",
+    "value": "Stainless steel"
+   },
+   {
+    "label": "Water resistance",
+    "value": "100 m"
+   },
+   {
+    "label": "Glass",
+    "value": "Mineral"
+   }
+  ],
+  "variantType": "option",
+  "variants": [
+   {
+    "id": "p008-Standard",
+    "label": "Standard",
+    "sku": "VL-WA-008-Standard",
+    "stock": 16
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p006"
+  ],
+  "createdDaysAgo": 51
+ },
+ {
+  "id": "p009",
+  "sku": "VL-WA-009",
+  "name": "Minimalist Slim Quartz",
+  "category": "watches",
+  "shortDescription": "A 7mm case that slips under any cuff.",
+  "description": "Pared back to the essentials, this slim quartz watch pairs a thin case with a soft leather strap.",
+  "price": 21500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p009-1.jpg",
+   "assets/images/products/p009-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Case size",
+    "value": "38 mm"
+   },
+   {
+    "label": "Movement",
+    "value": "Quartz"
+   },
+   {
+    "label": "Strap",
+    "value": "Leather"
+   },
+   {
+    "label": "Water resistance",
+    "value": "30 m"
+   },
+   {
+    "label": "Glass",
+    "value": "Mineral"
+   }
+  ],
+  "variantType": "option",
+  "variants": [
+   {
+    "id": "p009-Black dial",
+    "label": "Black dial",
+    "sku": "VL-WA-009-Blackdial",
+    "stock": 16
+   },
+   {
+    "id": "p009-Silver dial",
+    "label": "Silver dial",
+    "sku": "VL-WA-009-Silverdial",
+    "stock": 15
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p004"
+  ],
+  "createdDaysAgo": 54
+ },
+ {
+  "id": "p010",
+  "sku": "VL-WA-010",
+  "name": "Heritage Gold Dress Watch",
+  "category": "watches",
+  "shortDescription": "Gold-tone dress watch with Roman markers.",
+  "description": "Inspired by mid-century dress watches, with a gold-tone case and cream dial. A refined choice for formal occasions.",
+  "price": 96000,
+  "salePrice": 89000,
+  "images": [
+   "assets/images/products/p010-1.jpg",
+   "assets/images/products/p010-2.jpg",
+   "assets/images/products/p010-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Case size",
+    "value": "40 mm"
+   },
+   {
+    "label": "Movement",
+    "value": "Automatic"
+   },
+   {
+    "label": "Strap",
+    "value": "Leather"
+   },
+   {
+    "label": "Water resistance",
+    "value": "30 m"
+   },
+   {
+    "label": "Glass",
+    "value": "Sapphire"
+   }
+  ],
+  "variantType": "option",
+  "variants": [
+   {
+    "id": "p010-Standard",
+    "label": "Standard",
+    "sku": "VL-WA-010-Standard",
+    "stock": 6
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": true,
+  "relatedIds": [
+   "p002"
+  ],
+  "createdDaysAgo": 57
+ },
+ {
+  "id": "p011",
+  "sku": "VL-WA-011",
+  "name": "Tidal Diver 200M",
+  "category": "watches",
+  "shortDescription": "Dive-ready to 200 metres.",
+  "description": "A rugged diver with a unidirectional bezel, luminous markers and a screw-down crown. Rated to 200 metres.",
+  "price": 62500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p011-1.jpg",
+   "assets/images/products/p011-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Case size",
+    "value": "42 mm"
+   },
+   {
+    "label": "Movement",
+    "value": "Automatic"
+   },
+   {
+    "label": "Strap",
+    "value": "Rubber"
+   },
+   {
+    "label": "Water resistance",
+    "value": "200 m"
+   },
+   {
+    "label": "Glass",
+    "value": "Sapphire"
+   }
+  ],
+  "variantType": "option",
+  "variants": [
+   {
+    "id": "p011-Standard",
+    "label": "Standard",
+    "sku": "VL-WA-011-Standard",
+    "stock": 15
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p003"
+  ],
+  "createdDaysAgo": 60
+ },
+ {
+  "id": "p012",
+  "sku": "VL-WA-012",
+  "name": "Noir Ceramic Watch",
+  "category": "watches",
+  "shortDescription": "All-black ceramic with a matte finish.",
+  "description": "Scratch-resistant ceramic gives this watch a deep matte black finish. Light on the wrist and bold in appearance.",
+  "price": 45000,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p012-1.jpg",
+   "assets/images/products/p012-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Case size",
+    "value": "39 mm"
+   },
+   {
+    "label": "Movement",
+    "value": "Quartz"
+   },
+   {
+    "label": "Strap",
+    "value": "Ceramic"
+   },
+   {
+    "label": "Water resistance",
+    "value": "50 m"
+   },
+   {
+    "label": "Glass",
+    "value": "Sapphire"
+   }
+  ],
+  "variantType": "option",
+  "variants": [
+   {
+    "id": "p012-Standard",
+    "label": "Standard",
+    "sku": "VL-WA-012-Standard",
+    "stock": 0
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p020"
+  ],
+  "createdDaysAgo": 63
+ },
+ {
+  "id": "p013",
+  "sku": "VL-PF-013",
+  "name": "Oud Royale EDP",
+  "category": "perfumes",
+  "shortDescription": "Rich oud with saffron and leather.",
+  "description": "A deep, warm eau de parfum built around oud, saffron and soft leather. It lasts well into the night.",
+  "price": 16500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p013-1.jpg",
+   "assets/images/products/p013-2.jpg",
+   "assets/images/products/p013-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Concentration",
+    "value": "Eau de Parfum"
+   },
+   {
+    "label": "Top notes",
+    "value": "Saffron"
+   },
+   {
+    "label": "Heart notes",
+    "value": "Rose"
+   },
+   {
+    "label": "Base notes",
+    "value": "Oud, leather"
+   },
+   {
+    "label": "Longevity",
+    "value": "10+ hours"
+   }
+  ],
+  "variantType": "volume",
+  "variants": [
+   {
+    "id": "p013-50ml",
+    "label": "50ml",
+    "sku": "VL-PF-013-50ml",
+    "stock": 12
+   },
+   {
+    "id": "p013-100ml",
+    "label": "100ml",
+    "sku": "VL-PF-013-100ml",
+    "stock": 6
+   }
+  ],
+  "status": "active",
+  "isNew": true,
+  "isFeatured": false,
+  "relatedIds": [
+   "p001"
+  ],
+  "createdDaysAgo": 3
+ },
+ {
+  "id": "p014",
+  "sku": "VL-PF-014",
+  "name": "Velora Noir EDP",
+  "category": "perfumes",
+  "shortDescription": "Our signature evening scent.",
+  "description": "Velora Noir blends black pepper, iris and smoked woods into a confident signature fragrance.",
+  "price": 14900,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p014-1.jpg",
+   "assets/images/products/p014-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Concentration",
+    "value": "Eau de Parfum"
+   },
+   {
+    "label": "Top notes",
+    "value": "Black pepper"
+   },
+   {
+    "label": "Heart notes",
+    "value": "Iris"
+   },
+   {
+    "label": "Base notes",
+    "value": "Smoked woods"
+   },
+   {
+    "label": "Longevity",
+    "value": "8–10 hours"
+   }
+  ],
+  "variantType": "volume",
+  "variants": [
+   {
+    "id": "p014-50ml",
+    "label": "50ml",
+    "sku": "VL-PF-014-50ml",
+    "stock": 9
+   },
+   {
+    "id": "p014-100ml",
+    "label": "100ml",
+    "sku": "VL-PF-014-100ml",
+    "stock": 6
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": true,
+  "relatedIds": [
+   "p002"
+  ],
+  "createdDaysAgo": 69
+ },
+ {
+  "id": "p015",
+  "sku": "VL-PF-015",
+  "name": "Amber & Vanilla Eau de Parfum",
+  "category": "perfumes",
+  "shortDescription": "Warm amber wrapped in vanilla.",
+  "description": "A comforting blend of amber, vanilla and tonka bean. Sweet without being heavy.",
+  "price": 12800,
+  "salePrice": 10900,
+  "images": [
+   "assets/images/products/p015-1.jpg",
+   "assets/images/products/p015-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Concentration",
+    "value": "Eau de Parfum"
+   },
+   {
+    "label": "Top notes",
+    "value": "Mandarin"
+   },
+   {
+    "label": "Heart notes",
+    "value": "Amber"
+   },
+   {
+    "label": "Base notes",
+    "value": "Vanilla, tonka"
+   },
+   {
+    "label": "Longevity",
+    "value": "7–9 hours"
+   }
+  ],
+  "variantType": "volume",
+  "variants": [
+   {
+    "id": "p015-50ml",
+    "label": "50ml",
+    "sku": "VL-PF-015-50ml",
+    "stock": 14
+   },
+   {
+    "id": "p015-100ml",
+    "label": "100ml",
+    "sku": "VL-PF-015-100ml",
+    "stock": 8
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [],
+  "createdDaysAgo": 72
+ },
+ {
+  "id": "p016",
+  "sku": "VL-PF-016",
+  "name": "Citrus Veil Eau de Toilette",
+  "category": "perfumes",
+  "shortDescription": "Bright citrus for daytime.",
+  "description": "Sparkling bergamot and neroli over clean musk. A fresh scent made for hot afternoons.",
+  "price": 8900,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p016-1.jpg",
+   "assets/images/products/p016-2.jpg",
+   "assets/images/products/p016-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Concentration",
+    "value": "Eau de Toilette"
+   },
+   {
+    "label": "Top notes",
+    "value": "Bergamot"
+   },
+   {
+    "label": "Heart notes",
+    "value": "Neroli"
+   },
+   {
+    "label": "Base notes",
+    "value": "White musk"
+   },
+   {
+    "label": "Longevity",
+    "value": "4–6 hours"
+   }
+  ],
+  "variantType": "volume",
+  "variants": [
+   {
+    "id": "p016-50ml",
+    "label": "50ml",
+    "sku": "VL-PF-016-50ml",
+    "stock": 10
+   },
+   {
+    "id": "p016-100ml",
+    "label": "100ml",
+    "sku": "VL-PF-016-100ml",
+    "stock": 12
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [],
+  "createdDaysAgo": 75
+ },
+ {
+  "id": "p017",
+  "sku": "VL-PF-017",
+  "name": "Santal Musk Extrait",
+  "category": "perfumes",
+  "shortDescription": "Concentrated sandalwood and musk.",
+  "description": "A small-batch extrait with creamy sandalwood and skin musk. A single spray goes a long way.",
+  "price": 21000,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p017-1.jpg",
+   "assets/images/products/p017-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Concentration",
+    "value": "Extrait"
+   },
+   {
+    "label": "Top notes",
+    "value": "Cardamom"
+   },
+   {
+    "label": "Heart notes",
+    "value": "Sandalwood"
+   },
+   {
+    "label": "Base notes",
+    "value": "Musk"
+   },
+   {
+    "label": "Longevity",
+    "value": "12+ hours"
+   }
+  ],
+  "variantType": "volume",
+  "variants": [
+   {
+    "id": "p017-50ml",
+    "label": "50ml",
+    "sku": "VL-PF-017-50ml",
+    "stock": 3
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p005"
+  ],
+  "createdDaysAgo": 78
+ },
+ {
+  "id": "p018",
+  "sku": "VL-PF-018",
+  "name": "Rose Gold Mist Body Spray",
+  "category": "perfumes",
+  "shortDescription": "A light all-over body mist.",
+  "description": "A soft rose mist with a hint of pink pepper. Refreshing after a shower or through the day.",
+  "price": 4500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p018-1.jpg",
+   "assets/images/products/p018-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Concentration",
+    "value": "Body mist"
+   },
+   {
+    "label": "Top notes",
+    "value": "Pink pepper"
+   },
+   {
+    "label": "Heart notes",
+    "value": "Rose"
+   },
+   {
+    "label": "Base notes",
+    "value": "Soft musk"
+   },
+   {
+    "label": "Longevity",
+    "value": "2–3 hours"
+   }
+  ],
+  "variantType": "volume",
+  "variants": [
+   {
+    "id": "p018-100ml",
+    "label": "100ml",
+    "sku": "VL-PF-018-100ml",
+    "stock": 14
+   },
+   {
+    "id": "p018-200ml",
+    "label": "200ml",
+    "sku": "VL-PF-018-200ml",
+    "stock": 7
+   }
+  ],
+  "status": "archived",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [],
+  "createdDaysAgo": 81
+ },
+ {
+  "id": "p019",
+  "sku": "VL-SH-019",
+  "name": "Oxford Derby Leather",
+  "category": "shoes",
+  "shortDescription": "Classic derby in full-grain leather.",
+  "description": "A hand-finished derby in full-grain leather with a stitched sole. Formal enough for suits and relaxed enough for chinos.",
+  "price": 18900,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p019-1.jpg",
+   "assets/images/products/p019-2.jpg",
+   "assets/images/products/p019-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "Full-grain leather"
+   },
+   {
+    "label": "Sole",
+    "value": "Leather"
+   },
+   {
+    "label": "Closure",
+    "value": "Lace-up"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p019-40",
+    "label": "40",
+    "sku": "VL-SH-019-40",
+    "stock": 15
+   },
+   {
+    "id": "p019-41",
+    "label": "41",
+    "sku": "VL-SH-019-41",
+    "stock": 10
+   },
+   {
+    "id": "p019-42",
+    "label": "42",
+    "sku": "VL-SH-019-42",
+    "stock": 2
+   },
+   {
+    "id": "p019-43",
+    "label": "43",
+    "sku": "VL-SH-019-43",
+    "stock": 16
+   },
+   {
+    "id": "p019-44",
+    "label": "44",
+    "sku": "VL-SH-019-44",
+    "stock": 8
+   },
+   {
+    "id": "p019-45",
+    "label": "45",
+    "sku": "VL-SH-019-45",
+    "stock": 7
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": true,
+  "relatedIds": [
+   "p002",
+   "p007"
+  ],
+  "createdDaysAgo": 84
+ },
+ {
+  "id": "p020",
+  "sku": "VL-SH-020",
+  "name": "Suede Chelsea Boot",
+  "category": "shoes",
+  "shortDescription": "Soft suede with elastic side panels.",
+  "description": "A sleek Chelsea boot in supple suede with a stacked heel. Slip it on and go.",
+  "price": 22500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p020-1.jpg",
+   "assets/images/products/p020-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "Suede"
+   },
+   {
+    "label": "Sole",
+    "value": "Rubber"
+   },
+   {
+    "label": "Closure",
+    "value": "Elastic"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p020-40",
+    "label": "40",
+    "sku": "VL-SH-020-40",
+    "stock": 15
+   },
+   {
+    "id": "p020-41",
+    "label": "41",
+    "sku": "VL-SH-020-41",
+    "stock": 15
+   },
+   {
+    "id": "p020-42",
+    "label": "42",
+    "sku": "VL-SH-020-42",
+    "stock": 16
+   },
+   {
+    "id": "p020-43",
+    "label": "43",
+    "sku": "VL-SH-020-43",
+    "stock": 9
+   },
+   {
+    "id": "p020-44",
+    "label": "44",
+    "sku": "VL-SH-020-44",
+    "stock": 11
+   },
+   {
+    "id": "p020-45",
+    "label": "45",
+    "sku": "VL-SH-020-45",
+    "stock": 7
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p006",
+   "p012"
+  ],
+  "createdDaysAgo": 87
+ },
+ {
+  "id": "p021",
+  "sku": "VL-SH-021",
+  "name": "Minimal White Sneaker",
+  "category": "shoes",
+  "shortDescription": "Clean low-top in smooth leather.",
+  "description": "A minimal white sneaker with tonal stitching and a cushioned insole. It goes with almost everything.",
+  "price": 12500,
+  "salePrice": 10500,
+  "images": [
+   "assets/images/products/p021-1.jpg",
+   "assets/images/products/p021-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "Smooth leather"
+   },
+   {
+    "label": "Sole",
+    "value": "Rubber cupsole"
+   },
+   {
+    "label": "Closure",
+    "value": "Lace-up"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p021-40",
+    "label": "40",
+    "sku": "VL-SH-021-40",
+    "stock": 14
+   },
+   {
+    "id": "p021-41",
+    "label": "41",
+    "sku": "VL-SH-021-41",
+    "stock": 7
+   },
+   {
+    "id": "p021-42",
+    "label": "42",
+    "sku": "VL-SH-021-42",
+    "stock": 15
+   },
+   {
+    "id": "p021-43",
+    "label": "43",
+    "sku": "VL-SH-021-43",
+    "stock": 6
+   },
+   {
+    "id": "p021-44",
+    "label": "44",
+    "sku": "VL-SH-021-44",
+    "stock": 15
+   },
+   {
+    "id": "p021-45",
+    "label": "45",
+    "sku": "VL-SH-021-45",
+    "stock": 9
+   }
+  ],
+  "status": "active",
+  "isNew": true,
+  "isFeatured": false,
+  "relatedIds": [
+   "p003",
+   "p001"
+  ],
+  "createdDaysAgo": 3
+ },
+ {
+  "id": "p022",
+  "sku": "VL-SH-022",
+  "name": "Penny Loafer",
+  "category": "shoes",
+  "shortDescription": "Hand-stitched loafer with a penny strap.",
+  "description": "A polished leather loafer with a hand-sewn apron and flexible sole. Comfortable from the first wear.",
+  "price": 15500,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p022-1.jpg",
+   "assets/images/products/p022-2.jpg",
+   "assets/images/products/p022-3.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "Polished leather"
+   },
+   {
+    "label": "Sole",
+    "value": "Leather"
+   },
+   {
+    "label": "Closure",
+    "value": "Slip-on"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p022-40",
+    "label": "40",
+    "sku": "VL-SH-022-40",
+    "stock": 13
+   },
+   {
+    "id": "p022-41",
+    "label": "41",
+    "sku": "VL-SH-022-41",
+    "stock": 16
+   },
+   {
+    "id": "p022-42",
+    "label": "42",
+    "sku": "VL-SH-022-42",
+    "stock": 14
+   },
+   {
+    "id": "p022-43",
+    "label": "43",
+    "sku": "VL-SH-022-43",
+    "stock": 12
+   },
+   {
+    "id": "p022-44",
+    "label": "44",
+    "sku": "VL-SH-022-44",
+    "stock": 11
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [
+   "p004",
+   "p005"
+  ],
+  "createdDaysAgo": 93
+ },
+ {
+  "id": "p023",
+  "sku": "VL-SH-023",
+  "name": "Trail Runner Pro",
+  "category": "shoes",
+  "shortDescription": "Grippy, cushioned trail shoe.",
+  "description": "A trail runner with a lugged rubber outsole and responsive foam. Ready for rough paths and wet days.",
+  "price": 14200,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p023-1.jpg",
+   "assets/images/products/p023-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "Mesh and TPU"
+   },
+   {
+    "label": "Sole",
+    "value": "Lugged rubber"
+   },
+   {
+    "label": "Closure",
+    "value": "Lace-up"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p023-40",
+    "label": "40",
+    "sku": "VL-SH-023-40",
+    "stock": 13
+   },
+   {
+    "id": "p023-41",
+    "label": "41",
+    "sku": "VL-SH-023-41",
+    "stock": 15
+   },
+   {
+    "id": "p023-42",
+    "label": "42",
+    "sku": "VL-SH-023-42",
+    "stock": 13
+   },
+   {
+    "id": "p023-43",
+    "label": "43",
+    "sku": "VL-SH-023-43",
+    "stock": 11
+   },
+   {
+    "id": "p023-44",
+    "label": "44",
+    "sku": "VL-SH-023-44",
+    "stock": 10
+   },
+   {
+    "id": "p023-45",
+    "label": "45",
+    "sku": "VL-SH-023-45",
+    "stock": 9
+   }
+  ],
+  "status": "active",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [],
+  "createdDaysAgo": 96
+ },
+ {
+  "id": "p024",
+  "sku": "VL-SH-024",
+  "name": "Slip-On Canvas",
+  "category": "shoes",
+  "shortDescription": "Easy canvas slip-on.",
+  "description": "A relaxed canvas slip-on with a padded collar and vulcanised sole. A weekend favourite.",
+  "price": 6900,
+  "salePrice": null,
+  "images": [
+   "assets/images/products/p024-1.jpg",
+   "assets/images/products/p024-2.jpg"
+  ],
+  "specs": [
+   {
+    "label": "Material",
+    "value": "Cotton canvas"
+   },
+   {
+    "label": "Sole",
+    "value": "Vulcanised rubber"
+   },
+   {
+    "label": "Closure",
+    "value": "Slip-on"
+   },
+   {
+    "label": "Origin",
+    "value": "Pakistan"
+   }
+  ],
+  "variantType": "size",
+  "variants": [
+   {
+    "id": "p024-40",
+    "label": "40",
+    "sku": "VL-SH-024-40",
+    "stock": 8
+   },
+   {
+    "id": "p024-41",
+    "label": "41",
+    "sku": "VL-SH-024-41",
+    "stock": 9
+   },
+   {
+    "id": "p024-42",
+    "label": "42",
+    "sku": "VL-SH-024-42",
+    "stock": 7
+   },
+   {
+    "id": "p024-43",
+    "label": "43",
+    "sku": "VL-SH-024-43",
+    "stock": 15
+   },
+   {
+    "id": "p024-44",
+    "label": "44",
+    "sku": "VL-SH-024-44",
+    "stock": 10
+   }
+  ],
+  "status": "draft",
+  "isNew": false,
+  "isFeatured": false,
+  "relatedIds": [],
+  "createdDaysAgo": 99
+ }
+]

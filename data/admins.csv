@@ -1,0 +1,2 @@
+id,username,displayName,email,role,passwordHash,createdAt,passwordChangedAt,emailVerified
+a001,laksh_talreja,Laksh,lakshtalreja93@gmail.con,owner,pbkdf2-sha256$100000$e066acae43874c4b11d786735d7da7d8$0efc3be1252f2245a368055996d48e417ea3accc7949206d68685422e35f1dad,2026-12-11T14:25:53Z,2026-12-11T15:58:16Z,1

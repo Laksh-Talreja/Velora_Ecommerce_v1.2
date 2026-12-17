@@ -1,0 +1,18 @@
+orderId,productId,variantId,name,variantLabel,image,unitPrice,quantity
+ORD-1001,p019,p019-41,Oxford Derby Leather,41,assets/images/products/p019-1.jpg,18900,1
+ORD-1001,p003,p003-M,Essential Cotton Tee,M,assets/images/products/p003-1.jpg,3200,2
+ORD-1002,p004,p004-32,Slim Chino Trousers,32,assets/images/products/p004-1.jpg,6800,1
+ORD-1003,p016,p016-50ml,Citrus Veil Eau de Toilette,50ml,assets/images/products/p016-1.jpg,8900,1
+ORD-1004,p008,p008-Standard,Chronos Steel Chronograph,Standard,assets/images/products/p008-1.jpg,54000,1
+ORD-1005,p021,p021-42,Minimal White Sneaker,42,assets/images/products/p021-1.jpg,10500,1
+ORD-1005,p001,p001-L,Linen Overshirt,L,assets/images/products/p001-1.jpg,7500,1
+ORD-1006,p013,p013-100ml,Oud Royale EDP,100ml,assets/images/products/p013-1.jpg,16500,1
+ORD-1006,p015,p015-50ml,Amber & Vanilla Eau de Parfum,50ml,assets/images/products/p015-1.jpg,10900,1
+ORD-1006,p005,p005-M,Merino Knit Sweater,M,assets/images/products/p005-1.jpg,11500,1
+ORD-1007,p002,p002-M,Tailored Wool Blazer,M,assets/images/products/p002-1.jpg,24500,1
+ORD-1008,p009,p009-Black_dial,Minimalist Slim Quartz,Black dial,assets/images/products/p009-1.jpg,21500,1
+ORD-1008,p022,p022-42,Penny Loafer,42,assets/images/products/p022-1.jpg,15500,1
+ORD-1009,p014,p014-50ml,Velora Noir EDP,50ml,assets/images/products/p014-1.jpg,14900,2
+ORD-1010,p014,p014-Standard,Velora Noir EDP,Standard,assets/uploads/u-98b40a059d513ac1.jpg,14900,1
+ORD-1011,p019,p019-Standard,Oxford Derby Leather,Standard,assets/uploads/u-031c2aacee357961.jpg,18900,3
+ORD-1012,p007,p007-Standard,Aurelian Automatic,Standard,assets/uploads/u-61f4f99632eb45a1.jpg,78000,1

@@ -1,0 +1,447 @@
+[
+ {
+  "id": "ORD-1001",
+  "daysAgo": 20,
+  "status": "delivered",
+  "customer": {
+   "id": "c001",
+   "name": "Ayesha Khan",
+   "phone": "03001234567",
+   "email": "ayesha@example.com"
+  },
+  "address": {
+   "line": "House 12, Street 4, DHA Phase 5",
+   "city": "Karachi",
+   "postalCode": "75500",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p019",
+    "variantId": "p019-41",
+    "name": "Oxford Derby Leather",
+    "variantLabel": "41",
+    "image": "assets/images/products/p019-1.jpg",
+    "unitPrice": 18900,
+    "quantity": 1,
+    "lineTotal": 18900
+   },
+   {
+    "productId": "p003",
+    "variantId": "p003-M",
+    "name": "Essential Cotton Tee",
+    "variantLabel": "M",
+    "image": "assets/images/products/p003-1.jpg",
+    "unitPrice": 3200,
+    "quantity": 2,
+    "lineTotal": 6400
+   }
+  ],
+  "subtotal": 25300,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 0,
+  "total": 25300,
+  "paymentMethod": "cod",
+  "paymentProvider": null,
+  "paymentStatus": "pay_on_delivery",
+  "historyStatuses": [
+   "new",
+   "confirmed",
+   "processing",
+   "shipped",
+   "delivered"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1002",
+  "daysAgo": 15,
+  "status": "returned",
+  "customer": {
+   "id": "c002",
+   "name": "Bilal Ahmed",
+   "phone": "03219876543",
+   "email": "bilal@example.com"
+  },
+  "address": {
+   "line": "Flat 7, Gulberg III",
+   "city": "Lahore",
+   "postalCode": "54660",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p004",
+    "variantId": "p004-32",
+    "name": "Slim Chino Trousers",
+    "variantLabel": "32",
+    "image": "assets/images/products/p004-1.jpg",
+    "unitPrice": 6800,
+    "quantity": 1,
+    "lineTotal": 6800
+   }
+  ],
+  "subtotal": 6800,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 300,
+  "total": 7100,
+  "paymentMethod": "card_demo",
+  "paymentProvider": null,
+  "paymentStatus": "paid_demo",
+  "historyStatuses": [
+   "new",
+   "confirmed",
+   "processing",
+   "shipped",
+   "delivered",
+   "returned"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1003",
+  "daysAgo": 9,
+  "status": "cancelled",
+  "customer": {
+   "id": "c003",
+   "name": "Sana Malik",
+   "phone": "03335557788",
+   "email": "sana@example.com"
+  },
+  "address": {
+   "line": "22-B, F-8/3",
+   "city": "Islamabad",
+   "postalCode": "44000",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p016",
+    "variantId": "p016-50ml",
+    "name": "Citrus Veil Eau de Toilette",
+    "variantLabel": "50ml",
+    "image": "assets/images/products/p016-1.jpg",
+    "unitPrice": 8900,
+    "quantity": 1,
+    "lineTotal": 8900
+   }
+  ],
+  "subtotal": 8900,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 300,
+  "total": 9200,
+  "paymentMethod": "cod",
+  "paymentProvider": null,
+  "paymentStatus": "pay_on_delivery",
+  "historyStatuses": [
+   "new",
+   "confirmed",
+   "cancelled"
+  ],
+  "cancelReason": "Changed my mind",
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1004",
+  "daysAgo": 6,
+  "status": "shipped",
+  "customer": {
+   "id": "c001",
+   "name": "Ayesha Khan",
+   "phone": "03001234567",
+   "email": "ayesha@example.com"
+  },
+  "address": {
+   "line": "House 12, Street 4, DHA Phase 5",
+   "city": "Karachi",
+   "postalCode": "75500",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p008",
+    "variantId": "p008-Standard",
+    "name": "Chronos Steel Chronograph",
+    "variantLabel": "Standard",
+    "image": "assets/images/products/p008-1.jpg",
+    "unitPrice": 54000,
+    "quantity": 1,
+    "lineTotal": 54000
+   }
+  ],
+  "subtotal": 54000,
+  "discountAmount": 500,
+  "discountCode": "WELCOME500",
+  "shipping": 0,
+  "total": 53500,
+  "paymentMethod": "card_demo",
+  "paymentProvider": null,
+  "paymentStatus": "paid_demo",
+  "historyStatuses": [
+   "new",
+   "confirmed",
+   "processing",
+   "shipped"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1005",
+  "daysAgo": 4,
+  "status": "processing",
+  "customer": {
+   "id": "c002",
+   "name": "Bilal Ahmed",
+   "phone": "03219876543",
+   "email": "bilal@example.com"
+  },
+  "address": {
+   "line": "Flat 7, Gulberg III",
+   "city": "Lahore",
+   "postalCode": "54660",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p021",
+    "variantId": "p021-42",
+    "name": "Minimal White Sneaker",
+    "variantLabel": "42",
+    "image": "assets/images/products/p021-1.jpg",
+    "unitPrice": 10500,
+    "quantity": 1,
+    "lineTotal": 10500
+   },
+   {
+    "productId": "p001",
+    "variantId": "p001-L",
+    "name": "Linen Overshirt",
+    "variantLabel": "L",
+    "image": "assets/images/products/p001-1.jpg",
+    "unitPrice": 7500,
+    "quantity": 1,
+    "lineTotal": 7500
+   }
+  ],
+  "subtotal": 18000,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 0,
+  "total": 18000,
+  "paymentMethod": "wallet_demo",
+  "paymentProvider": "easypaisa",
+  "paymentStatus": "paid_demo",
+  "historyStatuses": [
+   "new",
+   "confirmed",
+   "processing"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1006",
+  "daysAgo": 3,
+  "status": "confirmed",
+  "customer": {
+   "id": "c003",
+   "name": "Sana Malik",
+   "phone": "03335557788",
+   "email": "sana@example.com"
+  },
+  "address": {
+   "line": "22-B, F-8/3",
+   "city": "Islamabad",
+   "postalCode": "44000",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p013",
+    "variantId": "p013-100ml",
+    "name": "Oud Royale EDP",
+    "variantLabel": "100ml",
+    "image": "assets/images/products/p013-1.jpg",
+    "unitPrice": 16500,
+    "quantity": 1,
+    "lineTotal": 16500
+   },
+   {
+    "productId": "p015",
+    "variantId": "p015-50ml",
+    "name": "Amber & Vanilla Eau de Parfum",
+    "variantLabel": "50ml",
+    "image": "assets/images/products/p015-1.jpg",
+    "unitPrice": 10900,
+    "quantity": 1,
+    "lineTotal": 10900
+   },
+   {
+    "productId": "p005",
+    "variantId": "p005-M",
+    "name": "Merino Knit Sweater",
+    "variantLabel": "M",
+    "image": "assets/images/products/p005-1.jpg",
+    "unitPrice": 11500,
+    "quantity": 1,
+    "lineTotal": 11500
+   }
+  ],
+  "subtotal": 38900,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 0,
+  "total": 38900,
+  "paymentMethod": "cod",
+  "paymentProvider": null,
+  "paymentStatus": "pay_on_delivery",
+  "historyStatuses": [
+   "new",
+   "confirmed"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1007",
+  "daysAgo": 2,
+  "status": "new",
+  "customer": {
+   "id": "c001",
+   "name": "Ayesha Khan",
+   "phone": "03001234567",
+   "email": "ayesha@example.com"
+  },
+  "address": {
+   "line": "House 12, Street 4, DHA Phase 5",
+   "city": "Karachi",
+   "postalCode": "75500",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p002",
+    "variantId": "p002-M",
+    "name": "Tailored Wool Blazer",
+    "variantLabel": "M",
+    "image": "assets/images/products/p002-1.jpg",
+    "unitPrice": 24500,
+    "quantity": 1,
+    "lineTotal": 24500
+   }
+  ],
+  "subtotal": 24500,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 0,
+  "total": 24500,
+  "paymentMethod": "cod",
+  "paymentProvider": null,
+  "paymentStatus": "pay_on_delivery",
+  "historyStatuses": [
+   "new"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1008",
+  "daysAgo": 1,
+  "status": "new",
+  "customer": {
+   "id": "c002",
+   "name": "Bilal Ahmed",
+   "phone": "03219876543",
+   "email": "bilal@example.com"
+  },
+  "address": {
+   "line": "Flat 7, Gulberg III",
+   "city": "Lahore",
+   "postalCode": "54660",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p009",
+    "variantId": "p009-Black dial",
+    "name": "Minimalist Slim Quartz",
+    "variantLabel": "Black dial",
+    "image": "assets/images/products/p009-1.jpg",
+    "unitPrice": 21500,
+    "quantity": 1,
+    "lineTotal": 21500
+   },
+   {
+    "productId": "p022",
+    "variantId": "p022-42",
+    "name": "Penny Loafer",
+    "variantLabel": "42",
+    "image": "assets/images/products/p022-1.jpg",
+    "unitPrice": 15500,
+    "quantity": 1,
+    "lineTotal": 15500
+   }
+  ],
+  "subtotal": 37000,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 0,
+  "total": 37000,
+  "paymentMethod": "card_demo",
+  "paymentProvider": null,
+  "paymentStatus": "paid_demo",
+  "historyStatuses": [
+   "new"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ },
+ {
+  "id": "ORD-1009",
+  "daysAgo": 0,
+  "status": "new",
+  "customer": {
+   "id": "c003",
+   "name": "Sana Malik",
+   "phone": "03335557788",
+   "email": "sana@example.com"
+  },
+  "address": {
+   "line": "22-B, F-8/3",
+   "city": "Islamabad",
+   "postalCode": "44000",
+   "note": ""
+  },
+  "items": [
+   {
+    "productId": "p014",
+    "variantId": "p014-50ml",
+    "name": "Velora Noir EDP",
+    "variantLabel": "50ml",
+    "image": "assets/images/products/p014-1.jpg",
+    "unitPrice": 14900,
+    "quantity": 2,
+    "lineTotal": 29800
+   }
+  ],
+  "subtotal": 29800,
+  "discountAmount": 0,
+  "discountCode": null,
+  "shipping": 0,
+  "total": 29800,
+  "paymentMethod": "wallet_demo",
+  "paymentProvider": "easypaisa",
+  "paymentStatus": "paid_demo",
+  "historyStatuses": [
+   "new"
+  ],
+  "cancelReason": null,
+  "estimatedDelivery": "3–5 working days"
+ }
+]

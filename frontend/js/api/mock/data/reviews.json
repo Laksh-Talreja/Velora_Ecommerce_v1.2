@@ -1,0 +1,90 @@
+[
+ {
+  "id": "r001",
+  "productId": "p019",
+  "name": "Ayesha Khan",
+  "customerId": "c001",
+  "rating": 5,
+  "comment": "Beautiful leather and very comfortable after two days of wear.",
+  "verified": true,
+  "visible": true,
+  "daysAgo": 12
+ },
+ {
+  "id": "r002",
+  "productId": "p019",
+  "name": "Hamza Raza",
+  "customerId": null,
+  "rating": 4,
+  "comment": "Great finish. Runs very slightly large, so check your size.",
+  "verified": false,
+  "visible": true,
+  "daysAgo": 25
+ },
+ {
+  "id": "r003",
+  "productId": "p008",
+  "name": "Bilal Ahmed",
+  "customerId": "c002",
+  "rating": 5,
+  "comment": "Heavy, solid and looks far more expensive than it is.",
+  "verified": false,
+  "visible": true,
+  "daysAgo": 6
+ },
+ {
+  "id": "r004",
+  "productId": "p008",
+  "name": "Nida Shah",
+  "customerId": null,
+  "rating": 3,
+  "comment": "Nice watch but the bracelet needed adjusting.",
+  "verified": false,
+  "visible": true,
+  "daysAgo": 18
+ },
+ {
+  "id": "r005",
+  "productId": "p013",
+  "name": "Sana Malik",
+  "customerId": "c003",
+  "rating": 5,
+  "comment": "The oud is rich without being overpowering. Lasts all day.",
+  "verified": true,
+  "visible": true,
+  "daysAgo": 2
+ },
+ {
+  "id": "r006",
+  "productId": "p013",
+  "name": "Usman Tariq",
+  "customerId": null,
+  "rating": 4,
+  "comment": "Lovely evening scent.",
+  "verified": false,
+  "visible": true,
+  "daysAgo": 9
+ },
+ {
+  "id": "r007",
+  "productId": "p021",
+  "name": "Fatima Noor",
+  "customerId": null,
+  "rating": 4,
+  "comment": "Clean design and goes with everything.",
+  "verified": false,
+  "visible": true,
+  "daysAgo": 4
+ },
+ {
+  "id": "r008",
+  "productId": "p021",
+  "name": "Ali Hassan",
+  "customerId": null,
+  "rating": 3,
+  "comment": "Hidden example review awaiting moderation.",
+  "verified": false,
+  "visible": false,
+  "daysAgo": 7
+ }
+]

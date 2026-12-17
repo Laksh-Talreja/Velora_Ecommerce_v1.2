@@ -1,0 +1,46 @@
+{
+ "store": {
+  "name": "Velora",
+  "logoPath": "assets/logo/velora-logo.svg",
+  "email": "hello@velora.pk",
+  "phone": "+92 300 1234567",
+  "address": "14 Zamzama Boulevard, DHA Phase 5, Karachi",
+  "hours": "Mon–Sat, 11:00 AM – 9:00 PM",
+  "currency": "PKR"
+ },
+ "shipping": {
+  "shippingFee": 300,
+  "freeShippingThreshold": 10000,
+  "estimatedDelivery": "3–5 working days"
+ },
+ "inventory": {
+  "lowStockThreshold": 5
+ },
+ "payments": [
+  {
+   "key": "cod",
+   "label": "Cash on Delivery",
+   "enabled": true
+  },
+  {
+   "key": "card_demo",
+   "label": "Card (demo)",
+   "enabled": true
+  },
+  {
+   "key": "wallet_demo",
+   "label": "Easypaisa / JazzCash (demo)",
+   "enabled": true
+  }
+ ],
+ "analytics": {
+  "weights": {
+   "view": 1,
+   "cartAdd": 3,
+   "purchase": 5
+  },
+  "highViewsMin": 20,
+  "lowConversionPct": 5,
+  "abandonedMinutes": 30
+ }
+}

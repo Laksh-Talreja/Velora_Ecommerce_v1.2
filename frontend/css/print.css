@@ -1,0 +1,12 @@
+/* Printing: only the order summary (confirmation page) or the invoice (admin). */
+@media print {
+  /* Paper stays light, so the invoice and order summary are readable. */
+  :root { color-scheme: light; --bg: #fff; --surface: #fff; --surface-2: #f2f2f2; --border: #ddd; --text: #000; --text-muted: #444; --gold-text: #6b5210; }
+  body { background: var(--surface); padding: 0 !important; }
+  #app-header, #app-footer, #cart-drawer, #toast-stack, #compare-tray, .toast-stack, .back-to-top, .no-print { display: none !important; }
+  .card { border: 0; box-shadow: none; }
+  body.print-invoice > *:not(#invoice) { display: none !important; }
+  #invoice { display: block !important; }
+  .check-mark { display: none; }
+}
+#invoice { display: none; padding: var(--s5); }

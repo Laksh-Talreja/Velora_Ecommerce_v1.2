@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">VELORA crowned V mark</title>
+  <desc id="desc">Champagne-gold crowned V monogram.</desc>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F8E7B0"/><stop offset=".5" stop-color="#C9A45C"/><stop offset="1" stop-color="#A77B35"/>
+  </linearGradient></defs>
+  <path d="M34 47 L22 20 L49 35 L80 8 L111 35 L138 20 L126 47 Z" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M39 56 H121" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M25 68 L68 151 L92 151 L135 68 L108 68 L80 122 L52 68 Z" fill="url(#gold)"/>
+</svg>

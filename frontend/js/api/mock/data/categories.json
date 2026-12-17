@@ -1,0 +1,30 @@
+[
+ {
+  "id": "clothing",
+  "name": "Clothing",
+  "image": "assets/images/categories/clothing.jpg",
+  "active": true,
+  "order": 1
+ },
+ {
+  "id": "watches",
+  "name": "Watches",
+  "image": "assets/images/categories/watches.jpg",
+  "active": true,
+  "order": 2
+ },
+ {
+  "id": "perfumes",
+  "name": "Perfumes",
+  "image": "assets/images/categories/perfumes.jpg",
+  "active": true,
+  "order": 3
+ },
+ {
+  "id": "shoes",
+  "name": "Shoes",
+  "image": "assets/images/categories/shoes.jpg",
+  "active": true,
+  "order": 4
+ }
+]

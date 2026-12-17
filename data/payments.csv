@@ -1,0 +1,1 @@
+txnRef,orderId,provider,amount,status,providerRef,responseCode,mode,redirectToken,redirectUsed,tokenExpires,createdAt,updatedAt,attempt,note

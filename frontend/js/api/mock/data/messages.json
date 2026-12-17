@@ -1,0 +1,29 @@
+[
+ {
+  "id": "m001",
+  "name": "Hira Aslam",
+  "email": "hira@example.com",
+  "subject": "Order enquiry",
+  "message": "Hello, can I change the delivery address for my recent order? I will be at my office this week.",
+  "daysAgo": 0,
+  "read": false
+ },
+ {
+  "id": "m002",
+  "name": "Daniyal Sheikh",
+  "email": "daniyal@example.com",
+  "subject": "Product question",
+  "message": "Is the Tidal Diver strap replaceable with a leather one? Thank you.",
+  "daysAgo": 1,
+  "read": false
+ },
+ {
+  "id": "m003",
+  "name": "Maryam Iqbal",
+  "email": "maryam@example.com",
+  "subject": "Feedback",
+  "message": "The packaging was lovely. I will definitely order again.",
+  "daysAgo": 5,
+  "read": true
+ }
+]

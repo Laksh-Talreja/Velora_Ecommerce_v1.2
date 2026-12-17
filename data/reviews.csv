@@ -1,0 +1,9 @@
+id,productId,customerId,name,rating,comment,verified,visible,createdAt
+r001,p019,c001,Ayesha Khan,5,Beautiful leather and very comfortable after two days of wear.,1,1,2026-11-27T12:15:11Z
+r002,p019,,Hamza Raza,4,"Great finish. Runs very slightly large, so check your size.",0,1,2026-11-14T12:15:11Z
+r003,p008,c002,Bilal Ahmed,5,"Heavy, solid and looks far more expensive than it is.",0,1,2026-12-03T12:15:11Z
+r004,p008,,Nida Shah,3,Nice watch but the bracelet needed adjusting.,0,1,2026-11-21T12:15:11Z
+r005,p013,c003,Sana Malik,5,The oud is rich without being overpowering. Lasts all day.,1,1,2026-12-07T12:15:11Z
+r006,p013,,Usman Tariq,4,Lovely evening scent.,0,1,2026-11-30T12:15:11Z
+r007,p021,,Fatima Noor,4,Clean design and goes with everything.,0,1,2026-12-05T12:15:11Z
+r008,p021,,Ali Hassan,3,Hidden example review awaiting moderation.,0,0,2026-12-02T12:15:11Z

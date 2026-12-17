@@ -1,0 +1,35 @@
+id,at,productId,variantId,change,newStock,reason,note,by
+h001,2026-12-06T12:15:11Z,p017,p017-50ml,-2,3,Damaged,,Store Owner
+h002,2026-12-11T14:46:41Z,p009,p009-Standard,15,15,Initial stock,,Store Owner
+h003,2026-12-11T14:51:43Z,p007,p007-Standard,9,9,Initial stock,,Store Owner
+h004,2026-12-11T14:59:27Z,p013,p013-Standard,6,6,Initial stock,,Store Owner
+h005,2026-12-11T14:59:44Z,p014,p014-Standard,6,6,Initial stock,,Store Owner
+h006,2026-12-11T15:00:09Z,p015,p015-Standard,8,8,Initial stock,,Store Owner
+h007,2026-12-11T15:00:23Z,p016,p016-Standard,12,12,Initial stock,,Store Owner
+h008,2026-12-11T15:00:34Z,p017,p017-Standard,3,3,Initial stock,,Store Owner
+h009,2026-12-11T15:00:53Z,p018,p018-Standard,7,7,Initial stock,,Store Owner
+h010,2026-12-11T15:04:19Z,p021,p021-Standard,9,9,Initial stock,,Store Owner
+h011,2026-12-11T15:04:38Z,p019,p019-Standard,7,7,Initial stock,,Store Owner
+h012,2026-12-11T15:04:51Z,p020,p020-Standard,7,7,Initial stock,,Store Owner
+h013,2026-12-11T15:05:02Z,p022,p022-Standard,11,11,Initial stock,,Store Owner
+h014,2026-12-11T15:05:13Z,p023,p023-Standard,9,9,Initial stock,,Store Owner
+h015,2026-12-11T15:05:27Z,p024,p024-Standard,10,10,Initial stock,,Store Owner
+h016,2026-12-11T15:09:25Z,p001,p001-Standard,16,16,Initial stock,,Store Owner
+h017,2026-12-11T15:10:06Z,p004,p004-Standard,12,12,Initial stock,,Store Owner
+h018,2026-12-11T15:10:20Z,p005,p005-Standard,7,7,Initial stock,,Store Owner
+h019,2026-12-11T15:10:41Z,p006,p006-Standard,15,15,Initial stock,,Store Owner
+h020,2026-12-11T15:12:02Z,p002,p002-Standard,7,7,Initial stock,,Store Owner
+h021,2026-12-11T15:25:27Z,p006,p006-White,2,2,Initial stock,,Store Owner
+h022,2026-12-11T15:26:53Z,p002,p002-Grey,4,4,Initial stock,,Store Owner
+h023,2026-12-11T15:26:53Z,p002,p002-White,3,3,Initial stock,,Store Owner
+h024,2026-12-11T15:28:22Z,p002,p002-Grey,-1,3,Manual edit,,Store Owner
+h025,2026-12-11T15:28:22Z,p002,p002-White,1,4,Manual edit,,Store Owner
+h026,2026-12-11T15:30:10Z,p006,p006-White,1,3,Manual edit,,Store Owner
+h027,2026-12-11T15:30:10Z,p006,p006-Grey,4,4,Initial stock,,Store Owner
+h028,2026-12-11T15:35:07Z,p025,p025-Silver,3,3,Initial stock,,Store Owner
+h029,2026-12-11T15:38:38Z,p014,p014-Standard,-1,5,order_confirmed,ORD-1010,System
+h030,2026-12-11T15:40:06Z,p002,p002-Grey___M,1,1,Initial stock,,Store Owner
+h031,2026-12-11T15:41:27Z,p002,p002-Grey___S,1,1,Manual edit,,Store Owner
+h032,2026-12-11T15:41:27Z,p002,p002-Grey___L,1,1,Initial stock,,Store Owner
+h033,2026-12-11T15:53:34Z,p007,p007-Standard,-1,8,order_confirmed,ORD-1012,System
+h034,2026-12-11T15:54:07Z,p007,p007-Standard,1,9,order_cancelled,ORD-1012,System

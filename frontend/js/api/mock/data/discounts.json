@@ -1,0 +1,53 @@
+[
+ {
+  "id": "d001",
+  "name": "Velora Welcome",
+  "code": "VELORA10",
+  "type": "percent",
+  "value": 10,
+  "minOrder": 5000,
+  "startDaysAgo": 40,
+  "endInDays": 90,
+  "usageLimit": null,
+  "usedCount": 14,
+  "appliesTo": {
+   "all": true,
+   "categories": []
+  },
+  "active": true
+ },
+ {
+  "id": "d002",
+  "name": "First Order",
+  "code": "WELCOME500",
+  "type": "fixed",
+  "value": 500,
+  "minOrder": 3000,
+  "startDaysAgo": 30,
+  "endInDays": 60,
+  "usageLimit": 100,
+  "usedCount": 8,
+  "appliesTo": {
+   "all": true,
+   "categories": []
+  },
+  "active": true
+ },
+ {
+  "id": "d003",
+  "name": "Season Offer",
+  "code": "EXPIRED20",
+  "type": "percent",
+  "value": 20,
+  "minOrder": 0,
+  "startDaysAgo": 70,
+  "endInDays": -30,
+  "usageLimit": null,
+  "usedCount": 31,
+  "appliesTo": {
+   "all": true,
+   "categories": []
+  },
+  "active": true
+ }
+]

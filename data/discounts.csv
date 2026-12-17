@@ -1,0 +1,4 @@
+id,name,code,type,value,minOrder,usageLimit,usedCount,appliesAll,categories,startDate,endDate,active
+d001,Velora Welcome,VELORA10,percent,15,5000,0,15,1,,2026-10-30,2027-03-09,1
+d002,First Order,WELCOME500,fixed,500,3000,100,8,1,,2026-11-09,2027-02-07,1
+d003,Season Offer,EXPIRED20,percent,20,0,0,31,1,,2026-09-30,2026-11-09,1

@@ -1,0 +1,4 @@
+id,name,email,subject,message,createdAt,read
+m001,Hira Aslam,hira@example.com,Order enquiry,"Hello, can I change the delivery address for my recent order? I will be at my office this week.",2026-12-09T11:46:23Z,0
+m002,Daniyal Sheikh,daniyal@example.com,Product question,Is the Tidal Diver strap replaceable with a leather one? Thank you.,2026-12-08T11:46:23Z,0
+m003,Maryam Iqbal,maryam@example.com,Feedback,The packaging was lovely. I will definitely order again.,2026-12-04T11:46:23Z,1
